@@ -47,7 +47,7 @@ export default function App() {
         hasResult={recommendation !== null}
       />
 
-      <main>
+      <main className="relative">
         {currentView === 'survey' && (
           <SurveyView
             onComplete={handleSurveyComplete}
